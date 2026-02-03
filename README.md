@@ -49,12 +49,3 @@ py -m streamlit run app.py --server.headless false
 - If the browser doesn't open, go to `http://localhost:8501` manually.
 - Ensure `flight_delay_model.pkl` uses a compatible scikit-learn version with your environment.
 
----
-
-## 💡 Tips
-- To generate `requirements.txt` from your current env: `py -m pip freeze > requirements.txt`.
-- For quick sharing without deployment services, use `ngrok` to expose your local port.
-
----
-
-If you want, I can also create a small `Procfile` or a GitHub-ready `.gitignore` for you.
